@@ -64,7 +64,7 @@ header {
 }
 
 .wrap {
-    max-width: 1160px;
+    max-width: 1440px;
     margin: 0 auto;
     padding: 0 24px
 }
@@ -104,7 +104,7 @@ nav .l a:hover {
 
 .btn {
     display: inline-block;
-    font: 600 15px Poppins, sans-serif;
+    font: 600 16px Poppins, sans-serif;
     padding: 13px 28px;
     border-radius: 99px;
     background: linear-gradient(90deg, var(--y), var(--o));
